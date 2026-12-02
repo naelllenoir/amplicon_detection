@@ -1,0 +1,10 @@
+locus_8(-)	AUGUSTUS	gene	8578167	8579797	1	-	.	locus_8(-).g1
+locus_20(-)	AUGUSTUS	gene	12095980	12098209	1	-	.	locus_20(-).g3
+locus_22(-)	AUGUSTUS	gene	12111069	12114623	1	-	.	locus_22(-).g4
+locus_24(-)	AUGUSTUS	gene	12127485	12131039	1	-	.	locus_24(-).g5
+locus_26(-)	AUGUSTUS	gene	12143881	12147435	1	-	.	locus_26(-).g6
+locus_28(-)	AUGUSTUS	gene	12160279	12163833	1	-	.	locus_28(-).g7
+locus_30(-)	AUGUSTUS	gene	12176676	12180230	1	-	.	locus_30(-).g8
+locus_33(+)	AUGUSTUS	gene	12289860	12293414	1	+	.	locus_33(+).g9
+locus_35(+)	AUGUSTUS	gene	12306265	12309819	1	+	.	locus_35(+).g10
+locus_37(+)	AUGUSTUS	gene	12322664	12326202	1	+	.	locus_37(+).g11
